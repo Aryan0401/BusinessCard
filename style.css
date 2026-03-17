@@ -1,0 +1,29 @@
+*{
+    font-family: Arial, Helvetica, sans-serif
+}
+.avatar{
+    
+}
+.outer{
+    display: flex;
+    background-color: lightgray;
+    padding: 20px;
+    width: 500px;
+    justify-content: space-between;
+    margin: 0 auto;
+    border-bottom: solid black 10px;
+    
+    
+}
+.avatar:hover{
+    /* border: solid black 5px; */
+    box-shadow: 4px 1px 10px black;
+}
+.info{
+    /* text-align: center; */
+    padding-right: 20px;
+   
+}
+.border-dotted{
+    border: dotted black 1px;
+}
